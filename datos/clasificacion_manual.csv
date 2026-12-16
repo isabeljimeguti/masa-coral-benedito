@@ -1,0 +1,11 @@
+id_concierto,tipo,fiabilidad,motivo
+29,Con orquesta,dudosa,"La agrupación figura con interrogantes: «¿Or. Benedito y Masa Coral de Madrid?»; las obras corales llevan «Or. + coro + solistas»"
+32,No celebrado,segura,"La tabla indica «Cancelado y aplazado» para este Festival Wagner (04/05/1919)"
+33,Con orquesta,inferida,"Concierto matinal (Novena de Beethoven, Parsifal, Rienzi); la tabla no escribe la palabra orquesta"
+66,Acto en la sede,segura,"Invitación de la Masa Coral a un concierto de cuarteto de cuerda en su salón de fiestas; no consta que el coro cante"
+67,Acto en la sede,segura,"Invitación de la Masa Coral a un recital de piano en su salón de fiestas; no consta que el coro cante"
+72,Acto en la sede,segura,"Invitación de la Masa Coral a una conferencia-concierto (piano a 4 manos) en su local; no consta que el coro cante"
+96,Acto en la sede,segura,"Invitación de la Masa Coral a una conferencia sobre Debussy y Ravel en el Conservatorio; no consta que el coro cante"
+94,Con banda,dudosa,"La agrupación figura como «Masa Coral de Madrid, coro del grupo de la Paloma y ¿banda?»"
+125,Sola,inferida,"Concierto popular con la agrupación «Masa Coral»; no consta ningún otro conjunto"
+35,Sola,segura,"La agrupación figura como «Sin orquesta»: concierto para socios de la Masa Coral"

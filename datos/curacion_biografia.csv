@@ -1,0 +1,198 @@
+﻿n,actuacion,tipo,fiabilidad,participacion,agrupaciones,id_tabla,n_conciertos,fecha_manual,nota
+1,N,,segura,conjunta,,,1,,Aviso de aplazamiento de conciertos; no es una actuación
+2,S,Con orquesta,inferida,conjunta,Orquesta Benedito,33,1,,Presentación de la Masa Coral; concierto matinal (conciertos de la Orquesta Benedito)
+3,N,,segura,conjunta,,,1,,Comisión municipal para crear la Masa Coral
+4,N,,segura,conjunta,,,1,,Junta; no es una actuación
+5,S,Con orquesta,segura,conjunta,Orquesta Benedito,40,1,,
+6,S,Con orquesta,segura,conjunta,Orquesta Benedito,44,1,,
+7,S,Sola,dudosa,conjunta,,,1,,"«sus coros mixtos (ya la Masa Coral aunque no se explicite)», con piano"
+8,S,Con orquesta,segura,conjunta,Orquesta (sin especificar),,1,,
+9,S,Sola,segura,conjunta,,,1,,
+10,S,Sola,segura,conjunta,,,1,,
+11,S,Sola,segura,conjunta,,,1,,
+12,S,Con orquesta,segura,conjunta,Orquesta (sin especificar),,1,,
+13,S,Sola,segura,conjunta,,,1,,
+14,S,Sola,segura,conjunta,Alumnos del Colegio de San Isidoro,56,1,,
+15,S,Con banda,segura,conjunta,Banda Municipal de Madrid,,1,,
+16,S,Sola,segura,conjunta,,,1,,
+17,S,Sola,segura,conjunta,,,1,,
+18,S,Con banda,segura,conjunta,Banda Municipal de Madrid; Banda de cornetas militar,,1,,
+19,S,Sola,dudosa,conjunta,,,1,,La fuente indica que también tocó la banda de Ingenieros; no consta que acompañara a la Masa Coral
+20,S,Con banda,dudosa,conjunta,Banda Municipal de Madrid,,1,,"«junto con una banda, probablemente la Banda Municipal»"
+21,S,Con banda,segura,conjunta,Banda Municipal de Madrid,,1,,
+22,S,Sola,dudosa,conjunta,,,1,,Coro mixto integrado por elementos de la Masa Coral
+23,S,Con orquesta,segura,conjunta,"Orquesta (Festival Ruso, dir. Rudolfo Gross)",,1,,
+24,S,Con orquesta,inferida,conjunta,Orquesta (sin especificar),,1,,Participaron los mismos artistas que en el Festival Ruso del día 3
+25,S,Con orquesta,segura,conjunta,Orquesta (sin especificar),,1,,
+26,S,Con banda y orquesta,segura,programa compartido,Banda Municipal de Madrid; Orquesta (sin especificar); Rondalla; Agrupación musical Ruperto Chapí,,1,,
+27,S,Con orquesta,segura,conjunta,Orquesta (sin especificar),,1,,
+28,S,Sola,inferida,conjunta,,,1,,La fuente no menciona otros conjuntos
+29,S,Con orquesta,segura,conjunta,Orquesta Benedito,,1,,
+30,S,Con orquesta,segura,conjunta,Orquesta Benedito,,1,,
+31,S,Con orquesta,segura,conjunta,Orquesta Benedito,,1,,
+32,S,Con banda,segura,conjunta,Banda Municipal de Madrid; Grupo coral de la Escuela de Cerámica; Niñas del I-E,,1,,
+33,S,Con orquesta,segura,conjunta,Orquesta Benedito,,1,,
+34,S,Con banda,segura,conjunta,Banda de Ingenieros,,1,,
+35,S,Sola,inferida,conjunta,,,1,1924-10,«Actuó con la Masa Coral»
+36,S,Con orquesta,segura,conjunta,Orquesta Filarmónica de Madrid,,1,,
+37,S,Con orquesta,segura,conjunta,Orquesta Benedito,,1,,
+38,N,,segura,conjunta,,,1,,Resumen genérico sin fecha
+39,S,Con orquesta,segura,conjunta,Orquesta Benedito,,1,,
+40,S,Con orquesta,segura,conjunta,Orquesta Benedito,,1,,
+41,S,Con banda,segura,conjunta,Banda Municipal de Madrid,,1,,
+42,S,Con banda,segura,conjunta,Banda Municipal de Madrid,,1,,
+43,S,Sola,segura,conjunta,,,1,,Retransmisión radiofónica
+44,S,Con orquesta,segura,conjunta,Orfeón Zaragozano; Orquesta Benedito,,2,1925-05-29,Conciertos de 29 y 30/05
+45,S,Sola,segura,conjunta,,,1,,Retransmisión radiofónica
+46,S,Sola,segura,conjunta,,,1,,Retransmisión radiofónica
+47,S,Con orquesta,segura,conjunta,Orquesta de la Estación (Unión Radio),,1,,
+48,S,Sola,segura,conjunta,,,1,,
+49,S,Con banda y orquesta,segura,programa compartido,Banda Municipal de Madrid; Orquesta Benedito,,1,,
+50,S,Con orquesta,segura,conjunta,Orquesta Benedito,,1,,
+51,S,Sola,segura,conjunta,,,1,,Retransmisión radiofónica
+52,N,,segura,conjunta,,,1,,Conferencia con niñas del I-E; la Masa Coral solo es el lugar
+53,S,Sola,segura,conjunta,,,1,,
+54,S,Sola,segura,conjunta,,,1,,
+55,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,1926-03,
+56,N,,segura,conjunta,,,1,,Junta de otra entidad en el salón de actos
+57,S,Con banda,segura,conjunta,Banda Municipal de Madrid,,1,,
+58,S,Sola,segura,conjunta,,,1,,
+59,S,Con banda,segura,conjunta,Banda Municipal de Madrid,,1,,Retransmisión radiofónica
+60,S,Con banda,segura,programa compartido,Banda Municipal de Madrid,,1,,
+61,S,Sola,segura,conjunta,,,1,1926-06-01,
+62,S,Con orquesta,segura,conjunta,Orquesta de la Estación (Unión Radio),,1,,Retransmisión radiofónica
+63,S,Sola,segura,conjunta,,,1,,
+64,S,Con orquesta,segura,conjunta,Asociación General de Profesores de Orquesta y Música de Madrid,,1,,
+65,S,Sola,segura,conjunta,,,1,,
+66,S,Sola,segura,conjunta,,,1,,
+67,S,Sola,segura,conjunta,,,1,,
+68,N,,segura,conjunta,,,1,,Concierto inferido de un rechazo; sin datos
+69,N,,segura,conjunta,,,1,,Actúan niñas del I-E; la Masa Coral solo es el lugar
+70,S,Sola,segura,conjunta,,,1,,
+71,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,1927-02,
+72,S,Con orquesta,segura,programa compartido,Orquesta Sinfónica de Madrid; Cuarteto Español,,1,,
+73,S,Sola,segura,conjunta,,,1,,
+74,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,,
+75,S,Con banda,segura,conjunta,Banda Municipal de Madrid,,1,,
+76,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,1927-05,Fecha imprecisa (finales de mayo y principios de junio); la fuente habla de conciertos en plural
+77,S,Con orquesta,segura,programa compartido,Orquesta Filarmónica de Madrid,,1,,
+78,N,,segura,conjunta,,,1,,Curso para extranjeros; concierto-lección
+79,S,Sola,segura,conjunta,,,1,,
+80,N,,segura,conjunta,,,1,,"«Masa coral de estudiantes» (coros universitarios), no la Masa Coral de Madrid"
+81,S,Con banda,segura,conjunta,Banda del regimiento de Asturias,,1,,
+82,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,,
+83,N,,segura,conjunta,,,1,,"«Masa Coral de Alumnos de la Escuela de Cerámica», otra agrupación"
+84,S,Con banda,segura,conjunta,Banda Municipal de Madrid,,1,,
+85,S,Sola,segura,conjunta,,,1,,
+86,S,Con orquesta,segura,conjunta,Orquesta (sin especificar),,1,,
+87,S,Con banda,segura,programa compartido,Banda Municipal de Madrid,,1,,
+88,S,Con orquesta,segura,programa compartido,Orquesta Sinfónica de Madrid,,1,,
+89,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,,
+90,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,,
+91,N,,segura,conjunta,,,1,,Conferencia de Benedito en la sede
+92,S,Con banda,segura,conjunta,Banda Municipal de Madrid,,1,,Retransmisión radiofónica
+93,S,Con banda,segura,conjunta,Banda Municipal de Madrid,,1,,
+94,N,,segura,conjunta,,,1,,Solicitud de subvención
+95,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,,
+96,N,,segura,conjunta,,,1,,Excursión de la Masa Coral Universitaria
+97,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,,
+98,S,Sola,segura,conjunta,,,1,,Participa la compañía del teatro de la Zarzuela y cantantes
+99,N,,segura,conjunta,,,1,,"Masa Coral Socialista, otra agrupación"
+100,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,,
+101,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,1930-04,
+102,S,Con orquesta,segura,conjunta,Orquesta Filarmónica de Madrid,,1,,
+103,S,Sola,segura,conjunta,,,1,,
+104,S,Con orquesta,segura,conjunta,Orquesta Clásica de Madrid,,1,,
+105,N,,segura,conjunta,,,1,,La fuente dice «Creo que se canceló por indisposición de Benedito»
+106,N,,segura,conjunta,,,1,,Curso de verano
+107,S,Con orquesta,segura,conjunta,Orquesta Clásica de Madrid,,1,,
+108,S,Con orquesta,segura,conjunta,Orquesta Clásica de Madrid,68,1,,
+109,N,,segura,conjunta,,,1,,Continuación de la entrada anterior (crítica)
+110,S,Sola,segura,conjunta,,69,1,,
+111,N,,segura,conjunta,,,1,,Concierto de la Orquesta Universitaria en la sede; no consta actuación de la Masa Coral
+112,S,Con orquesta,segura,conjunta,Orquesta Filarmónica de Madrid,70,1,,
+113,N,,segura,conjunta,,,1,,Agradecimiento de Julio Gómez en una crítica
+114,S,Sola,segura,conjunta,,71,1,,
+115,S,Con banda,segura,conjunta,Banda Municipal de Madrid; Bandas militares (regimientos); Coros Gallegos Rosalía de Castro,73,1,,
+116,S,Con orquesta,segura,conjunta,Orquesta Clásica de Madrid,74,1,,
+117,S,Sola,segura,conjunta,,75,1,,
+118,N,,segura,conjunta,,,1,,Cursos para extranjeros
+119,S,Con banda,segura,conjunta,Banda Republicana,77,1,,
+120,N,,segura,conjunta,,,1,,Visita de una asociación coral extranjera
+121,S,Sola,segura,conjunta,,78,1,,
+122,N,,segura,conjunta,,,1,,No consta que se trate de la Masa Coral de Madrid (la propia fuente lo duda)
+123,N,,segura,conjunta,,,1,,No se especifica qué agrupación dio el concierto
+124,S,Con banda,segura,conjunta,Banda Republicana,79,1,,
+125,S,Sola,segura,conjunta,,80,1,,
+126,S,Con banda,segura,conjunta,Banda Republicana,81,1,,
+127,N,,segura,conjunta,,,1,,Continuación de la entrada anterior
+128,S,Sola,inferida,conjunta,,,1,1932-04,Concierto en honor del nuevo presidente
+129,S,Sola,segura,conjunta,,,1,,
+130,S,Con banda,segura,conjunta,Banda Municipal de Madrid,82,1,,
+131,N,,segura,conjunta,,,1,,Reunión de maestros
+132,S,Sola,segura,conjunta,,83,1,,
+133,S,Sola,segura,conjunta,,84,1,,
+134,S,Sola,segura,conjunta,,,1,,
+135,S,Sola,segura,conjunta,,85,1,,
+136,N,,segura,conjunta,,,1,,Actúan escolares dirigidos por Benedito
+137,N,,segura,conjunta,,,1,,Orquesta Universitaria
+138,N,,segura,conjunta,,,1,,Radio
+139,N,,segura,conjunta,,,1,,Junta Esperantista
+140,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,86,1,,
+141,N,,segura,conjunta,,,1,,Nueva junta directiva
+142,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,88,1,,
+143,N,,segura,conjunta,,,1,,Concierto de clave y piano en la sede
+144,S,Sola,segura,conjunta,,,1,1933-04,
+145,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,89,1,,
+146,N,,segura,conjunta,,,1,,Actúa la masa coral del Instituto-Escuela
+147,N,,segura,conjunta,,,1,,Subvención municipal
+148,S,Con banda,segura,conjunta,Banda Municipal de Madrid,90,1,,
+149,N,,segura,conjunta,,,1,,Masa Coral Manchega (Ciudad Real)
+150,N,,segura,conjunta,,,1,,Masa Coral Manchega (Ciudad Real)
+151,S,Sola,segura,conjunta,,91,1,,
+152,S,Sola,segura,conjunta,,92,1,,
+153,S,Con banda,segura,conjunta,Banda Municipal de Madrid,93,1,,
+154,S,Con banda,dudosa,conjunta,,94,1,,Canciones a voces solas y para coro y banda
+155,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,,
+156,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,,
+157,N,,segura,conjunta,,,1,,Críticas del concierto anterior
+158,N,,segura,conjunta,,,1,,Críticas del concierto anterior
+159,N,,segura,conjunta,,,1,,Críticas del concierto anterior
+160,N,,segura,conjunta,,,1,,Críticas del concierto anterior
+161,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,95,1,,
+162,N,,segura,conjunta,,,1,,Crítica
+163,S,Con orquesta,segura,conjunta,Orquesta Clásica de Madrid,,1,,
+164,S,Con orquesta,segura,conjunta,Orquesta Clásica de Madrid,,1,,
+165,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,1934-04-14,Fiesta escolar y universitaria retransmitida por radio
+166,S,Con orquesta,segura,conjunta,Orquesta Filarmónica de Madrid; Orfeón Donostiarra,,1,,
+167,N,,segura,conjunta,,,1,,Programa del concierto del 16/04/1934
+168,N,,segura,conjunta,,,1,,Programa del concierto del 16/04/1934
+169,S,Con orquesta,segura,conjunta,Orquesta Filarmónica de Madrid,,1,,
+170,N,,segura,conjunta,,,1,,Nota sobre una obra del concierto anterior
+171,S,Con banda,segura,conjunta,Banda Municipal de Madrid,,1,,
+172,S,Con banda,segura,conjunta,Banda de Ingenieros,,1,,
+173,S,Sola,segura,conjunta,,,1,,
+174,S,Sola,segura,conjunta,,,1,,
+175,S,Sola,segura,conjunta,,97,1,,Con cuarteto y sexteto de cuerda en la parte instrumental
+176,S,Sola,segura,conjunta,,,1,,
+177,S,Con orquesta,segura,conjunta,Orquesta Filarmónica de Madrid,,1,,
+178,N,,segura,conjunta,,,1,,Recepción de una confederación
+179,S,Sola,segura,conjunta,,,1,,
+180,S,Con banda,segura,conjunta,Banda de Ingenieros,,1,,
+181,S,Con orquesta,segura,conjunta,Orquesta (dir. Álvarez Cantos),,1,,
+182,S,Con orquesta,segura,conjunta,Orquesta Sinfónica de Madrid,,1,,
+183,N,,segura,conjunta,,,1,,Proyecto de nueva orquesta
+184,S,Con orquesta,segura,conjunta,Orquesta Benedito,,1,,
+185,S,Con orquesta,segura,conjunta,Orquesta Benedito; Cuarteto de Cantores Clásicos Españoles,,1,,
+186,S,Con orquesta,segura,conjunta,Orquesta Benedito; Trío Hispano-Húngaro,98,1,,
+187,S,Con orquesta,segura,conjunta,Orquesta Benedito,99,1,,
+188,S,Con orquesta,segura,conjunta,Orquesta Benedito,100,1,,
+189,S,Con orquesta,segura,conjunta,Orquesta propia de la Masa Coral,101,1,,
+190,S,Con banda,segura,programa compartido,Banda Republicana,,1,,
+191,S,Con orquesta,segura,conjunta,Orquesta propia de la Masa Coral (reforzada con profesores de la Asociación General de Profesores de Orquesta),,1,,
+192,S,Con orquesta,segura,conjunta,Orquesta de Educación y Descanso,106,1,1944-04,
+193,N,,segura,conjunta,,,1,,Resumen (1946) cubierto por los conciertos de la tabla
+194,N,,segura,conjunta,,,1,,Resumen (1946) cubierto por los conciertos de la tabla
+195,N,,segura,conjunta,,,1,,Nota biográfica
+196,S,Sola,segura,conjunta,,,1,1958-04-12,
+197,S,Sola,segura,conjunta,,,1,1958-04-18,Coro y piano

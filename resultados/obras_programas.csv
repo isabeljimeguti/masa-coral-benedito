@@ -1,0 +1,622 @@
+﻿id_concierto,tipo,titulo_original,compositor_original,fuente_programa,titulo,compositor,clave_final
+1,Con orquesta,Obertura en estilo italiano,Schubert,tabla,Obertura en estilo italiano,Schubert,obertura en estilo italiano
+1,Con orquesta,Minuetto,Boccherini,tabla,Minuetto,Boccherini,minuetto
+1,Con orquesta,Rapsodia montañesa,J. L. Lloret,tabla,Rapsodia montañesa,J. L. Lloret,rapsodia montanesa
+1,Con orquesta,En Sevilla está el amor,Rossini,tabla,En Sevilla está el amor,Rossini,en sevilla esta el amor
+1,Con orquesta,Cavallería Rusticana,Mascagni,tabla,Cavallería Rusticana,Mascagni,cavalleria rusticana
+2,Con orquesta,Sinfonía nº9,Beethoven,tabla,Novena sinfonía,Beethoven,novena sinfonia
+2,Con orquesta,Escena de la consagración del Graal de “Parsifal”,Wagner,tabla,Escena de la consagración del Graal de “Parsifal,Wagner,escena de la consagracion del graal de parsifal
+2,Con orquesta,Rienzi (obertura),Wagner,tabla,Rienzi,Wagner,rienzi
+3,Sola,Lieder y obras de violín y piano,,tabla,Lieder y obras de violín y piano,,lieder y obras de violin y piano
+4,Con orquesta,Marcha militar,Schubert,tabla,Marcha militar,Schubert,marcha militar
+4,Con orquesta,Penas andaluzas,P. Marquina,tabla,Penas andaluzas,P. Marquina,penas andaluzas
+4,Con orquesta,En el bosque,Ofelia de Ochoa,tabla,En el bosque,Ofelia de Ochoa,en el bosque
+4,Con orquesta,Capricho español,Rimsky-Korsakow,tabla,Capricho español,Rimsky-Korsakow,capricho espanol
+4,Con orquesta,Así cantan los chicos (Tres escenas infantiles),Jesús de Guridi,tabla,Así cantan los chicos,Guridi,asi cantan los chicos
+4,Con orquesta,"Fantasía op.80 para piano, coros y orquesta",Beethoven,tabla,"Fantasía para piano, coros y orquesta, op. 80",Beethoven,fantasia para piano coros y orquesta op 80
+4,Con orquesta,Largo,Haendel,tabla,Largo,Haendel,largo
+4,Con orquesta,Egmont,Beethoven,tabla,Egmont,Beethoven,egmont
+6,Con orquesta,Escena de la consagración del Graal de “Parsifal”,Wagner,tabla,Escena de la consagración del Graal de “Parsifal,Wagner,escena de la consagracion del graal de parsifal
+6,Con orquesta,Egmont (obertura),Beethoven,tabla,Egmont,Beethoven,egmont
+6,Con orquesta,La gloria de Dios en la Naturaleza,Beethoven,tabla,La gloria de Dios en la Naturaleza,Beethoven,la gloria de dios en la naturaleza
+6,Con orquesta,"Fantasía op.80 para piano, coros y orquesta",Beethoven,tabla,"Fantasía para piano, coros y orquesta, op. 80",Beethoven,fantasia para piano coros y orquesta op 80
+6,Con orquesta,Así cantan los chicos (Tres escenas infantiles),J. Guiridi,tabla,Así cantan los chicos,Guridi,asi cantan los chicos
+6,Con orquesta,Canciones españolas:,(Popular),tabla,Canciones españolas:,(Popular),canciones espanolas
+6,Con orquesta,Aria de “Jergis” (Largo),Haendel,tabla,Aria de “Jergis,Haendel,aria de jergis
+6,Con orquesta,Rienzi (obra),Wagner,tabla,Rienzi,Wagner,rienzi
+12,Con orquesta,En las estepas del Asia Central,Borodine,biografía,En las estepas del Asia Central,Borodine,en las estepas del asia central
+12,Con orquesta,Andante can. tabile (del cuarteto en re,,biografía,Andante cantabile del cuarteto en re,Tchaikovsky,andante cantabile del cuarteto en re
+12,Con orquesta,Capricho español,Rimsky-Korsakow,biografía,Capricho español,Rimsky-Korsakow,capricho espanol
+12,Con orquesta,El príncipe Igor,,biografía,El príncipe Igor (fragmentos),Borodin,el principe igor fragmentos
+12,Con orquesta,Komarinskaja,Glinka,biografía,Komarinskaja,Glinka,komarinskaja
+12,Con orquesta,1812,Obertura solemne,biografía,1812 (obertura solemne),Tchaikovsky,1812 obertura solemne
+14,Sola,A la lá de Monforte,Galicia,tabla,Alalá de Monforte,Benedito,alala de monforte
+14,Sola,Cantar panadeiro,Galicia,tabla,Cantar de pandeiro,Benedito,cantar de pandeiro
+14,Sola,Canto popular (Me dices),Asturias,tabla,Canto popular,,canto popular
+14,Sola,Añada (Canción de cuna),Asturias,tabla,Añada,,anada
+14,Sola,"Vite, vite, vite",Asturias,tabla,"Vite, vite, vite",Benedito,vite vite vite
+14,Sola,El Ruiseñor,Cataluña,tabla,El Ruiseñor,Mas y Serracant,el ruisenor
+14,Sola,La Hilandera,Cataluña,tabla,La Hilandera,,la hilandera
+14,Sola,Los tres tambores,Cataluña,tabla,Los tres tambores,Lambert,los tres tambores
+14,Sola,No se va la paloma (Ronda),Santander,tabla,No se va la paloma,Santander,no se va la paloma
+14,Sola,Día de fiesta,Vasconia,tabla,Día de fiesta,Benedito,dia de fiesta
+14,Sola,El manzano (Aldapeko),Vasconia,tabla,El manzano,,el manzano
+14,Sola,Canto aguinaldo,Andalucía,tabla,Canto aguinaldo,,canto aguinaldo
+14,Sola,Las Torrás,Murcia,tabla,Las Torrás,Benedito,las torras
+14,Sola,Los Pastores,Soria,tabla,Los Pastores,Benedito,los pastores
+14,Sola,Tonada (Los mozos de Monleón),Salamanca,tabla,Tonada,,tonada
+14,Sola,Riberana (El burro),Salamanca,tabla,Riberana,Lloret,riberana
+14,Sola,En casa del tío Vicente,León,tabla,En casa del tío Vicente,,en casa del tio vicente
+14,Sola,Los cordones que tú me dabas,León,tabla,Los cordones que tú me dabas,,los cordones que tu me dabas
+14,Sola,Cantos de Boda,León,tabla,Cantos de boda,Benedito,cantos de boda
+15,Con banda,El Dos de Mayo,Chueca,biografía,El Dos de Mayo,Chueca,el dos de mayo
+15,Con banda,Pan y toros,Barbieri,biografía,Pan y toros,Barbieri,pan y toros
+15,Con banda,Los diamantes de la corona,,biografía,Los diamantes de la corona,Barbieri,los diamantes de la corona
+15,Con banda,La Dolores,,biografía,La Dolores,Bretón,la dolores
+21,Con banda,Las dos palomas,,biografía,Las dos palomas,,las dos palomas
+21,Con banda,Tonada de ronda,Eanda y coro,biografía,Tonada de ronda,Benedito,tonada de ronda
+21,Con banda,"La filadora (Cataluña), Vives. C,",,biografía,"La filadora (Cataluña), Vives. C,",,la filadora cataluna vives c
+21,Con banda,"(Vasconia), a voces solas, Guridi. D,",,biografía,"(Vasconia), a voces solas, Guridi. D,",,vasconia a voces solas guridi d
+21,Con banda,"(Avila), Benedito. E,",,biografía,"(Avila), Benedito. E,",,avila benedito e
+21,Con banda,Séptima sinfonía,Beethoven,biografía,Séptima sinfonía,Beethoven,septima sinfonia
+21,Con banda,Los diamantes de la corona,Barbieri,biografía,Los diamantes de la corona,Barbieri,los diamantes de la corona
+21,Con banda,Bohemios,,biografía,Bohemios,Vives,bohemios
+23,Con orquesta,Mozart y Salieri,,biografía,Mozart y Salieri,,mozart y salieri
+25,Con orquesta,Garín,Bretón,biografía,Garín,Bretón,garin
+25,Con orquesta,Escenas andaluzas,Bretón,biografía,Escenas andaluzas,Bretón,escenas andaluzas
+25,Con orquesta,"Serenata, a la Alhambra",Bretón,biografía,"Serenata, a la Alhambra",Bretón,serenata a la alhambra
+25,Con orquesta,La Dolores,Bretón,biografía,La Dolores,Bretón,la dolores
+25,Con orquesta,Séptima sinfonía,,biografía,Séptima sinfonía,Beethoven,septima sinfonia
+25,Con orquesta,El Buque fantasma,Wagner,biografía,El buque fantasma,Wagner,el buque fantasma
+27,Con orquesta,Marcha militar,Schubert,biografía,Marcha militar,Schubert,marcha militar
+27,Con orquesta,Lobgesang,Mendelssohn,biografía,Lobgesang,Mendelssohn,lobgesang
+27,Con orquesta,Magnificat,J. S,biografía,Magnificat,J. S. Bach,magnificat
+27,Con orquesta,Largo religioso,Haendel,biografía,Largo religioso,Haendel,largo religioso
+27,Con orquesta,Jerjes,Haendel,biografía,Jerjes,Haendel,jerjes
+27,Con orquesta,El Buque fantasma,Wágner,biografía,El buque fantasma,Wagner,el buque fantasma
+27,Con orquesta,Bolero,Barbieri,biografía,Bolero,Barbieri,bolero
+27,Con orquesta,Los Diamantes de la corona,Barbieri,biografía,Los diamantes de la corona,Barbieri,los diamantes de la corona
+30,Con orquesta,El Mesías,,biografía,El Mesías,Haendel,el mesias
+30,Con orquesta,Seguidillas,,biografía,Seguidillas,,seguidillas
+30,Con orquesta,Córdoba y Sevilla,,biografía,Córdoba y Sevilla,,cordoba y sevilla
+30,Con orquesta,La Dolores,,biografía,La Dolores,Bretón,la dolores
+31,Con orquesta,Romarins roja,Glinka,biografía,Romarins roja,Glinka,romarins roja
+31,Con orquesta,El príncipe Igor,,biografía,El príncipe Igor (fragmentos),Borodin,el principe igor fragmentos
+31,Con orquesta,Tonadas de Ronda,León,biografía,Tonada de ronda,Benedito,tonada de ronda
+31,Con orquesta,A lá lá de Monforte,Galicia,biografía,Alalá de Monforte,Benedito,alala de monforte
+31,Con orquesta,"Menéate, buena moza",Asturias,biografía,"Menéate, buena moza",,meneate buena moza
+31,Con orquesta,Los mozos de Monleón,Salamanca,biografía,Los mozos de Monleón,Benedito,los mozos de monleon
+31,Con orquesta,Can-tos de boda,La Bañeza,biografía,Cantos de boda,Benedito,cantos de boda
+31,Con orquesta,Cantar de pandeiro,Galicia,biografía,Cantar de pandeiro,Benedito,cantar de pandeiro
+31,Con orquesta,El cautivo,López Devesa,biografía,El cautivo,López Devesa,el cautivo
+31,Con orquesta,El,,biografía,El,,el
+31,Con orquesta,", seguidillas, Villa. 7.°",,biografía,", seguidillas, Villa. 7.°",,seguidillas villa 7
+32,Con banda,La Giralda,Juarranz,biografía,La Giralda,Juarranz,la giralda
+32,Con banda,Homenaje a Chueca,,biografía,Homenaje a Chueca,,homenaje a chueca
+32,Con banda,Valencia canta,Serrano,biografía,Valencia canta,Serrano,valencia canta
+32,Con banda,Medi-Mendiyan,Usandizaga,biografía,MediMendiyan,Usandizaga,medimendiyan
+32,Con banda,Los Diamantes de la Corona,Barbieri,biografía,Los diamantes de la corona,Barbieri,los diamantes de la corona
+32,Con banda,Bohemios,Vives,biografía,Bohemios,Vives,bohemios
+38,Con orquesta,Ifigenia in Aulis,Gluck,biografía,Ifigenia en Áulide (obertura),Gluck,ifigenia en aulide obertura
+38,Con orquesta,Granada,Albéniz-Benedito,biografía,Granada,Albéniz-Benedito,granada
+38,Con orquesta,Baile en San Antonio de la Florida,Moreno Torroba,biografía,Baile en San Antonio de la Florida,Moreno Torroba,baile en san antonio de la florida
+38,Con orquesta,Tonadas de ronda,Benedito,biografía,Tonada de ronda,Benedito,tonada de ronda
+38,Con orquesta,La dama de Aragón,,biografía,La dama de Aragón,,la dama de aragon
+38,Con orquesta,Las Torrás,Benedito,biografía,Las Torrás,Benedito,las torras
+38,Con orquesta,Era feliz la niña,,biografía,Era feliz la niña,Guridi,era feliz la nina
+38,Con orquesta,Cantar de pandeiro,Benedito,biografía,Cantar de pandeiro,Benedito,cantar de pandeiro
+38,Con orquesta,Mar en calma y viaje feliz,,biografía,Mar en calma y viaje feliz,,mar en calma y viaje feliz
+38,Con orquesta,Cantata 140,,biografía,Cantata 140 (coral variado),J. S. Bach,cantata 140 coral variado
+39,Con orquesta,Der Freitchutz,,biografía,Der Freitchutz,,der freitchutz
+39,Con orquesta,Orgía,Turina,biografía,Orgía,Turina,orgia
+39,Con orquesta,Danzas fantásticas,Turina,biografía,Danzas fantásticas,Turina,danzas fantasticas
+39,Con orquesta,Capricho brillante,,biografía,Capricho brillante,,capricho brillante
+39,Con orquesta,Ya la alegre primavera,Rimsky-Korsakow,biografía,Ya la alegre primavera,Rimsky-Korsakow,ya la alegre primavera
+39,Con orquesta,La siesta,,biografía,La siesta,Morera,la siesta
+39,Con orquesta,Canto de los vaqueros,,biografía,Canto de los vaqueros de Suiza,Benedito,canto de los vaqueros de suiza
+39,Con orquesta,Albada,,biografía,Albada,,albada
+39,Con orquesta,La danza de la alegría,,biografía,La danza de la alegría,,la danza de la alegria
+39,Con orquesta,Pavana,Faure,biografía,Pavana,Fauré,pavana
+39,Con orquesta,Andante,,biografía,Andante,,andante
+39,Con orquesta,Casation,,biografía,Casation,,casation
+39,Con orquesta,Scherzo buslesco,,biografía,Scherzo burlesco,Martini,scherzo burlesco
+39,Con orquesta,«Aleluya,,biografía,Aleluya (de El Mesías),Haendel,aleluya de el mesias
+39,Con orquesta,El Mesías,Haendel,biografía,El Mesías,Haendel,el mesias
+40,Con banda,Danzas eslavas,Dvorak,biografía,Danzas eslavas,Dvorak,danzas eslavas
+40,Con banda,Ave María,Chubert,biografía,Ave María,Chubert,ave maria
+40,Con banda,Tonadas de ron-da,Benedito,biografía,Tonada de ronda,Benedito,tonada de ronda
+40,Con banda,Serrana,Benedito,biografía,Serrana,Benedito,serrana
+40,Con banda,Día de fiesťa,Benedito,biografía,Día de fiesťa,Benedito,dia de fiesta
+40,Con banda,La siesta,Morera,biografía,La siesta,Morera,la siesta
+40,Con banda,Las torrás,Benedito,biografía,Las torrás,Benedito,las torras
+40,Con banda,Los preludios,Liszt,biografía,Los preludios,Liszt,los preludios
+40,Con banda,Scherzo burlesco,Martini,biografía,Scherzo burlesco,Martini,scherzo burlesco
+40,Con banda,Nueva patria,Grieg,biografía,Nueva patria,Grieg,nueva patria
+41,Con banda,Anacreon,Cherubini,biografía,Anacreon,Cherubini,anacreon
+41,Con banda,Melodía y momento musical,Schubert,biografía,Melodía y momento musical,Schubert,melodia y momento musical
+41,Con banda,Danza de los velos,,biografía,Danza de los velos,,danza de los velos
+41,Con banda,Salomé,Strauss,biografía,Salomé,Strauss,salome
+41,Con banda,Cantar de pandeiro,Benedito,biografía,Cantar de pandeiro,Benedito,cantar de pandeiro
+41,Con banda,Los mozos de Monleón,Benedito,biografía,Los mozos de Monleón,Benedito,los mozos de monleon
+41,Con banda,Cantos de boda,Benedito,biografía,Cantos de boda,Benedito,cantos de boda
+41,Con banda,Los tres tambores,Lambert,biografía,Los tres tambores,Lambert,los tres tambores
+41,Con banda,Cracoviak,Moniuzko,biografía,Cracoviak,Moniuzko,cracoviak
+41,Con banda,Andante con variaciones,Beethoven,biografía,Andante con variaciones,Beethoven,andante con variaciones
+41,Con banda,Pavana,Gabriel Fauré,biografía,Pavana,Fauré,pavana
+41,Con banda,Danzas guerreras,,biografía,El príncipe Igor (fragmentos),Borodin,el principe igor fragmentos
+45,Sola,Noche de Reyes,Serrano,biografía,Noche de Reyes,Serrano,noche de reyes
+45,Sola,La manta zamorana,,biografía,La manta zamorana,,la manta zamorana
+45,Sola,Corre mulilla,,biografía,Corre mulilla,,corre mulilla
+45,Sola,La sombra de Montemar,,biografía,La sombra de Montemar,,la sombra de montemar
+45,Sola,Lagarteranas,,biografía,Lagarteranas,,lagarteranas
+46,Con orquesta,La pasión,Haydn,biografía,La pasión,Haydn,la pasion
+46,Con orquesta,Himno de alabanza,Mendelssohn,biografía,Himno de alabanza,Mendelssohn,himno de alabanza
+46,Con orquesta,Cantata 140,Bach,biografía,Cantata 140 (coral variado),J. S. Bach,cantata 140 coral variado
+46,Con orquesta,Magnificat,Bach,biografía,Magnificat,J. S. Bach,magnificat
+46,Con orquesta,El Mesías,Haendel,biografía,El Mesías,Haendel,el mesias
+47,Sola,Himno a la Naturaleza,Beethoven,biografía,Himno a la Naturaleza,Beethoven,himno a la naturaleza
+47,Sola,Pavana,Fauré,biografía,Pavana,Fauré,pavana
+47,Sola,Alborada castellana,Benedito,biografía,Alborada castellana,Benedito,alborada castellana
+47,Sola,Día de fiesta,Benedito,biografía,Día de fiesta,Benedito,dia de fiesta
+47,Sola,El ruiseñor,Mas y Serracant,biografía,El ruiseñor,Mas y Serracant,el ruisenor
+47,Sola,Alalá de Monforte,Benedito,biografía,Alalá de Monforte,Benedito,alala de monforte
+47,Sola,Cantos de bodas,Benedito,biografía,Cantos de boda,Benedito,cantos de boda
+47,Sola,Becqueriana,J. Alfonso,biografía,Becqueriana,J. Alfonso,becqueriana
+47,Sola,La cuna vacía,Benedito,biografía,La cuna vacía,Benedito,la cuna vacia
+47,Sola,El tralalá y punteado,Granados,biografía,El tralalá y punteado,Granados,el tralala y punteado
+47,Sola,Scherzo burlesco,Martini,biografía,Scherzo burlesco,Martini,scherzo burlesco
+47,Sola,Nueva patria,Grieg,biografía,Nueva patria,Grieg,nueva patria
+50,Sola,Telesfaro y Telesforo,,biografía,Telesfaro y Telesforo,,telesfaro y telesforo
+50,Sola,Juegos de niños,Bizet,biografía,Juegos de niños,Bizet,juegos de ninos
+50,Sola,Fantoches,Alvarez,biografía,Fantoches,Alvarez,fantoches
+50,Sola,Dorabella,Elgar,biografía,Dorabella,Elgar,dorabella
+50,Sola,Canzonetta,Mendelssohn,biografía,Canzonetta,Mendelssohn,canzonetta
+50,Sola,Así cantan los chicos,Guridi,biografía,Así cantan los chicos,Guridi,asi cantan los chicos
+52,Sola,Canción de Mayo,,biografía,Canción de Mayo,,cancion de mayo
+52,Sola,Los sirgadores del Volga,Doyen,biografía,Los sirgadores del Volga,Doyen,los sirgadores del volga
+52,Sola,El príncipe Igor,Borodine,biografía,El príncipe Igor (fragmentos),Borodin,el principe igor fragmentos
+52,Sola,Cracoviak,Maniuszko,biografía,Cracoviak,Moniuzko,cracoviak
+52,Sola,Elegía,Massenet,biografía,Elegía,Massenet,elegia
+52,Sola,La Roselina,Schubert,biografía,La Roselina,Schubert,la roselina
+52,Sola,J'ai perdoné,Schumann,biografía,J'ai perdoné,Schumann,j ai perdone
+52,Sola,El majo discreto,Granados,biografía,El majo discreto,Granados,el majo discreto
+52,Sola,Buque fantasma,Wágner,biografía,El buque fantasma,Wagner,el buque fantasma
+52,Sola,Elisa Beth,Wágner,biografía,Elisa Beth,Wágner,elisa beth
+52,Sola,Lohengrin,Wágner,biografía,Lohengrin,Wágner,lohengrin
+53,Con orquesta,Evocación medieval,,biografía,Evocación medieval,,evocacion medieval
+53,Con orquesta,Tota Pulchra,,biografía,Tota Pulchra,,tota pulchra
+55,Sola,Concierto en sol menor,Max Bruch,biografía,Concierto en sol menor,Max Bruch,concierto en sol menor
+55,Sola,Humoresque,Dvorak,biografía,Humoresque,Dvorak,humoresque
+55,Sola,La trova gitana,Alonso,biografía,La trova gitana,Alonso,la trova gitana
+55,Sola,Bohème,Puccini,biografía,Bohème,Puccini,boheme
+55,Sola,Pesciolino,,biografía,Pesciolino,,pesciolino
+55,Sola,La Geisha,Jones,biografía,La Geisha,Jones,la geisha
+55,Sola,La rosa campesina,Schubert,biografía,La rosa campesina,Schubert,la rosa campesina
+55,Sola,La cuna vacía,Benedito,biografía,La cuna vacía,Benedito,la cuna vacia
+55,Sola,Bergerette (siglo XVIII),Weckerlin,biografía,Bergerette,Weckerlin,bergerette
+55,Sola,Le Roseau,Godefroid,biografía,Le Roseau,Godefroid,le roseau
+55,Sola,Hojas de otoño,,biografía,Hojas de otoño,,hojas de otono
+55,Sola,Valse Caprice,Verdalle,biografía,Valse Caprice,Verdalle,valse caprice
+56,Con banda,Los esclavos felices,Arriaga,biografía,Los esclavos felices,Arriaga,los esclavos felices
+56,Con banda,Suite española,Albéniz,biografía,Suite española,Albéniz,suite espanola
+56,Con banda,Canciones populares: paño moruno,,biografía,Canciones populares: paño moruno,,canciones populares pano moruno
+56,Con banda,Canción de marineros,,biografía,Canción de marineros,B. Fernández,cancion de marineros
+56,Con banda,A la de Monforte,,biografía,Alalá de Monforte,Benedito,alala de monforte
+56,Con banda,Tonada de Ronda,,biografía,Tonada de ronda,Benedito,tonada de ronda
+56,Con banda,Los pastores,,biografía,Los pastores,Benedito,los pastores
+56,Con banda,El manzano,,biografía,El manzano,,el manzano
+56,Con banda,Albada,,biografía,Albada,,albada
+56,Con banda,El Ampurdán,,biografía,El Ampurdán,Morera,el ampurdan
+56,Con banda,La procesión del Rocío en Triana,Turina,biografía,La procesión del Rocío en Triana,Turina,la procesion del rocio en triana
+56,Con banda,Goyescas,Granados,biografía,Goyescas,Granados,goyescas
+56,Con banda,Mendi-Mendiyan,Usandizaga,biografía,MendiMendiyan,Usandizaga,mendimendiyan
+56,Con banda,El Cristo de la Vega,Villa,biografía,El Cristo de la Vega,Villa,el cristo de la vega
+61,Con orquesta,Quinta Sinfonía,Dvorak,biografía,Quinta Sinfonía,Dvorak,quinta sinfonia
+61,Con orquesta,Los preludios,Liszt,biografía,Los preludios,Liszt,los preludios
+61,Con orquesta,Baile a lo alto,Benedito,biografía,Baile a lo alto,Benedito,baile a lo alto
+61,Con orquesta,Aquelarre,Guridi,biografía,Aquelarre,Guridi,aquelarre
+61,Con orquesta,Día de fiesta,Benedito,biografía,Día de fiesta,Benedito,dia de fiesta
+61,Con orquesta,La siesta,Morera,biografía,La siesta,Morera,la siesta
+61,Con orquesta,Cantar de pandeiro,Benedito,biografía,Cantar de pandeiro,Benedito,cantar de pandeiro
+61,Con orquesta,Scherzo burlesco,P. Martín,biografía,Scherzo burlesco,Martini,scherzo burlesco
+61,Con orquesta,Nueva Patria,Grieg,biografía,Nueva patria,Grieg,nueva patria
+62,Sola,Tonada de Ronda,Benedito,biografía,Tonada de ronda,Benedito,tonada de ronda
+62,Sola,Canto de la sierra de Cameros,,biografía,Canto de la sierra de Cameros,,canto de la sierra de cameros
+62,Sola,Baile a lo alto,,biografía,Baile a lo alto,Benedito,baile a lo alto
+62,Sola,Los mozos de Monleón,,biografía,Los mozos de Monleón,Benedito,los mozos de monleon
+62,Sola,Le nozze de Figaro,Mozart,biografía,Le nozze de Figaro,Mozart,le nozze de figaro
+62,Sola,Les amours du poète,,biografía,Les amours du poète,,les amours du poete
+62,Sola,"ai pardonné, Schumann;",,biografía,"ai pardonné, Schumann;",,ai pardonne schumann
+62,Sola,", Schubert;",,biografía,", Schubert;",,schubert
+62,Sola,"(tonadilla), Granados;",,biografía,"(tonadilla), Granados;",,tonadilla granados
+62,Sola,", Guervós;",,biografía,", Guervós;",,guervos
+62,Sola,"; a) La vi llorando; b) Albada, Benedito;",,biografía,"; a) La vi llorando; b) Albada, Benedito;",,a la vi llorando b albada benedito
+62,Sola,"(Salamanca), Benedito;",,biografía,"(Salamanca), Benedito;",,salamanca benedito
+62,Sola,", idem;",,biografía,", idem;",,idem
+62,Sola,", García Blanco; También Castilla canta",Manzanares,biografía,", García Blanco; También Castilla canta",Manzanares,garcia blanco tambien castilla canta
+67,Con orquesta,Himno a la Naturaleza,Beethoven,biografía,Himno a la Naturaleza,Beethoven,himno a la naturaleza
+67,Con orquesta,"Fantasía para piano, coros y orquesta, en do menor",Beethoven,biografía,"Fantasía para piano, coros y orquesta, op. 80",Beethoven,fantasia para piano coros y orquesta op 80
+70,Con banda,España cañí,Marquina,biografía,España cañí,Marquina,espana cani
+70,Con banda,Los gavilanes,Guerrero,biografía,Los gavilanes,Guerrero,los gavilanes
+70,Con banda,Aquelarre,Guridi,biografía,Aquelarre,Guridi,aquelarre
+70,Con banda,Canción de marine ros,Fernández,biografía,Canción de marineros,B. Fernández,cancion de marineros
+70,Con banda,"Tonada de ronda) (León), Benedito;",La sardana de las monjas,biografía,Tonada de ronda,Benedito,tonada de ronda
+70,Con banda,Cádiz,Chueca y Valverde,biografía,Cádiz,Chueca y Valverde,cadiz
+70,Con banda,El primer día feliz,Caballero,biografía,El primer día feliz,Caballero,el primer dia feliz
+75,Con orquesta,Obertura de maestros cantores,Wagner,biografía,Obertura de maestros cantores,Wagner,obertura de maestros cantores
+75,Con orquesta,Canto de los vaqueros de Suiza,Benedito,biografía,Canto de los vaqueros de Suiza,Benedito,canto de los vaqueros de suiza
+75,Con orquesta,Así cantan los chicos,Guridi,biografía,Así cantan los chicos,Guridi,asi cantan los chicos
+75,Con orquesta,Scherzo,P. Martini,biografía,Scherzo,P. Martini,scherzo
+75,Con orquesta,Novena sinfonía,,biografía,Novena sinfonía,Beethoven,novena sinfonia
+77,Sola,Salve,,biografía,Salve,,salve
+77,Sola,Aleluya,,biografía,Aleluya (de El Mesías),Haendel,aleluya de el mesias
+78,Con orquesta,Canción Luis XIII,,biografía,Canción Luis XIII,,cancion luis xiii
+78,Con orquesta,Pavana,Couperin Kreisler,biografía,Pavana,Fauré,pavana
+78,Con orquesta,Berceuse,Fauré,biografía,Berceuse,Fauré,berceuse
+78,Con orquesta,Idoménée,Mozart,biografía,Idoménée,Mozart,idomenee
+78,Con orquesta,Minueto,Bolzoni,biografía,Minueto,Bolzoni,minueto
+78,Con orquesta,Gavota,,biografía,Gavota,,gavota
+78,Con orquesta,Las cantigas de Alfonso X el Sabio,,biografía,Las cantigas de Alfonso X el Sabio,,las cantigas de alfonso x el sabio
+78,Con orquesta,El príncipe Igor,Borodine,biografía,El príncipe Igor (fragmentos),Borodin,el principe igor fragmentos
+78,Con orquesta,Leyenda,Tschaiskowsky,biografía,Leyenda,Tschaikowsky,leyenda
+78,Con orquesta,Vals,Brahms,biografía,Vals,Brahms,vals
+80,Con orquesta,El vendedor de estampas,Conchita Supervía,biografía,El vendedor de estampas,Conchita Supervía,el vendedor de estampas
+82,Con orquesta,Misa en mi bemol,,biografía,Misa en mi bemol,,misa en mi bemol
+82,Con orquesta,Novena,,biografía,Novena sinfonía,Beethoven,novena sinfonia
+83,Con banda,La calesera,,biografía,La calesera,,la calesera
+83,Con banda,El huésped del Sevillano,,biografía,El huésped del Sevillano,,el huesped del sevillano
+83,Con banda,El caserío,,biografía,El caserío,,el caserio
+83,Con banda,Cantos de boda,Benedito,biografía,Cantos de boda,Benedito,cantos de boda
+83,Con banda,Tonada de ronda,Benedito,biografía,Tonada de ronda,Benedito,tonada de ronda
+83,Con banda,Era feliz la niña,Guridi,biografía,Era feliz la niña,Guridi,era feliz la nina
+83,Con banda,El Ampurdán,Morera,biografía,El Ampurdán,Morera,el ampurdan
+83,Con banda,La siega,Mendelssohn,biografía,La siega,Mendelssohn,la siega
+83,Con banda,Scherzo burlesco,E. Martínez,biografía,Scherzo burlesco,Martini,scherzo burlesco
+83,Con banda,Madrid,,biografía,Madrid,R. Villa,madrid
+83,Con banda,Gigantes y cabezudos,,biografía,Jota de Gigantes y cabezudos,Caballero,jota de gigantes y cabezudos
+94,Con orquesta,Oratorio de Noel,Saint Säens,tabla,Oratorio de Noel,Saint Säens,oratorio de noel
+94,Con orquesta,Folklore español,,tabla,Folklore español,,folklore espanol
+94,Con orquesta,Villancico de la zarzuela “El mismo demonio”,Chapí,tabla,Villancico de la zarzuela “El mismo demonio,Chapí,villancico de la zarzuela el mismo demonio
+94,Con orquesta,Jocoso (s. XVI),Durango,tabla,Jocoso,Durango,jocoso
+94,Con orquesta,Ronda andaluza,,tabla,Ronda andaluza,,ronda andaluza
+94,Con orquesta,"Canciones alemanas, francesas y bohemias",Arr. por Benedito,tabla,"Canciones alemanas, francesas y bohemias",Arr. por Benedito,canciones alemanas francesas y bohemias
+94,Con orquesta,Romance de ciego,Arr. por Benedito,tabla,Romance de ciego,Arr. por Benedito,romance de ciego
+96,Con orquesta,Obertura de “Coriolano”,Beethoven,tabla,Obertura de “Coriolano,Beethoven,obertura de coriolano
+96,Con orquesta,Nocturnos,Debussy,tabla,Nocturnos,Debussy,nocturnos
+96,Con orquesta,Los encantos del Viernes Santo de “Parsifal”,Wagner,tabla,Los encantos del Viernes Santo de “Parsifal,Wagner,los encantos del viernes santo de parsifal
+96,Con orquesta,Siete canciones infantiles,Gómez,tabla,Siete canciones infantiles,Gómez,siete canciones infantiles
+96,Con orquesta,Vidrieras de iglesia (Cuatro impresiones sinfónicas),Respighi,tabla,Vidrieras de iglesia,Respighi,vidrieras de iglesia
+96,Con orquesta,La Valse,Ravel,tabla,La Valse,Ravel,la valse
+98,Con banda,Gitanería andaluza (pasodoble),Cambronero,tabla,Gitanería andaluza,Cambronero,gitaneria andaluza
+98,Con banda,Fragmentos de la zarzuela “La Marsellesa”,Caballero,tabla,Fragmentos de la zarzuela “La Marsellesa,Caballero,fragmentos de la zarzuela la marsellesa
+98,Con banda,El bateo (popurrí),Chueca,tabla,El bateo,Chueca,el bateo
+98,Con banda,La siega,Mendelssohn,tabla,La siega,Mendelssohn,la siega
+98,Con banda,Danzas guerreras de “El Príncipe Ígor”,Borodin,tabla,El príncipe Igor (fragmentos),Borodin,el principe igor fragmentos
+98,Con banda,Foliada de Pontevedra,,tabla,Foliada de Pontevedra,,foliada de pontevedra
+98,Con banda,Pandeira de Luego,,tabla,Pandeira de Luego,,pandeira de luego
+98,Con banda,Quer que llo querer,,tabla,Quer que llo querer,,quer que llo querer
+98,Con banda,Cantar de Mena,,tabla,Cantar de Mena,,cantar de mena
+98,Con banda,Alalá de Chantada,,tabla,Alalá de Chantada,,alala de chantada
+98,Con banda,Foliada de Carrasmales,,tabla,Foliada de Carrasmales,,foliada de carrasmales
+98,Con banda,Catorce de abril,Adela Anaya,tabla,Catorce de abril,Adela Anaya,catorce de abril
+98,Con banda,Gran fantasía de “La patria chica”,Chapí,tabla,Gran fantasía de “La patria chica,Chapí,gran fantasia de la patria chica
+98,Con banda,Himno a la Naturaleza,Beethoven,tabla,Himno a la Naturaleza,Beethoven,himno a la naturaleza
+98,Con banda,El Ampurdán (Cataluña),Morera,tabla,El Ampurdán,Morera,el ampurdan
+98,Con banda,El mutilano (Vasconia),Guridi,tabla,El mutilano,Guridi,el mutilano
+98,Con banda,Els la nieve (Asturias),B. Fernández,tabla,Els la nieve,B. Fernández,els la nieve
+98,Con banda,Villancico andaluz (Andalucía),Benedito,tabla,Villancico andaluz,Benedito,villancico andaluz
+98,Con banda,"Madrid, canción de la maja",Villa,tabla,"Madrid, canción de la maja",Villa,madrid cancion de la maja
+99,Con orquesta,Concierto en la menor para instrumentos de arco,Vivaldi,tabla,Concierto en la menor para instrumentos de arco,Vivaldi,concierto en la menor para instrumentos de arco
+99,Con orquesta,Rimas infantiles,María Rodrigo,tabla,Rimas infantiles,María Rodrigo,rimas infantiles
+99,Con orquesta,"Soirs, pequeñas piezas",Fl. Schmitt,tabla,"Soirs, pequeñas piezas",Fl. Schmitt,soirs pequenas piezas
+99,Con orquesta,Suite ingenua,Antonio Jose,tabla,Suite ingenua,Antonio Jose,suite ingenua
+99,Con orquesta,Concierto en re mayor,Haydn,tabla,Concierto en re mayor,Haydn,concierto en re mayor
+99,Con orquesta,"El Mesías, Oratorio (Fragmentos)",Handel,tabla,El Mesías,Haendel,el mesias
+100,Sola,Mefistófeles,Boito,tabla,Mefistófeles,Boito,mefistofeles
+100,Sola,Andrea Chenier,Giordano,tabla,Andrea Chenier,Giordano,andrea chenier
+100,Sola,Penitas de amor,A. Martín,tabla,Penitas de amor,A. Martín,penitas de amor
+100,Sola,Pastorela argentina,A. Martín,tabla,Pastorela argentina,A. Martín,pastorela argentina
+100,Sola,"Fantasía en do mayor, op. 15",Schubert,tabla,"Fantasía en do mayor, op. 15",Schubert,fantasia en do mayor op 15
+100,Sola,Mazeppa,Liszt,tabla,Mazeppa,Liszt,mazeppa
+100,Sola,El Mesías,Haydn,tabla,El Mesías,Haendel,el mesias
+101,Con banda,"Maja de Madrid, canción",Villa,tabla,"Maja de Madrid, canción",Villa,maja de madrid cancion
+101,Con banda,Villancico andaluz,Benedito,tabla,Villancico andaluz,Benedito,villancico andaluz
+101,Con banda,"El Ampurdán, sardana",Morera,tabla,"El Ampurdán, sardana",Morera,el ampurdan sardana
+101,Con banda,Pasacalle de “Cádiz”,Chueca,tabla,Pasacalle de “Cádiz,Chueca,pasacalle de cadiz
+101,Con banda,Canción extremeña,,tabla,Canción extremeña,,cancion extremena
+101,Con banda,Jota de “La Dolores”,Bretón,tabla,Jota de “La Dolores,Bretón,jota de la dolores
+102,Sola,Canciones populares españolas y extranjeras,,tabla,Canciones populares españolas y extranjeras,,canciones populares espanolas y extranjeras
+103,Con banda,La Revoltosa,Chapí,tabla,La Revoltosa,Chapí,la revoltosa
+103,Con banda,Pan y Toros,Barbieri,tabla,Pan y Toros,Barbieri,pan y toros
+103,Con banda,Pasacalle de “Cádiz”,Chueca,tabla,Pasacalle de “Cádiz,Chueca,pasacalle de cadiz
+103,Con banda,Jota de “Gigantes y cabezudos”,Caballero,tabla,Jota de Gigantes y cabezudos,Caballero,jota de gigantes y cabezudos
+103,Con banda,La Balanguera,Vives,tabla,La Balanguera,Vives,la balanguera
+103,Con banda,La muñeira,,tabla,La muñeira,,la muneira
+103,Con banda,La marcha de “La manolería”,Barbieri,tabla,La marcha de “La manolería,Barbieri,la marcha de la manoleria
+104,Sola,Pan y Toros (fragmentos),Barbieri,tabla,Pan y Toros,Barbieri,pan y toros
+104,Sola,El barberillo de Lavapiés (fragmentos),Barbieri,tabla,El barberillo de Lavapiés,Barbieri,el barberillo de lavapies
+104,Sola,Una maja,Villa,tabla,Una maja,Villa,una maja
+105,Con banda,Pinos de Roma,Respighi,tabla,Pinos de Roma,Respighi,pinos de roma
+105,Con banda,Variaciones sobre un tema suizo,Mohr,tabla,Variaciones sobre un tema suizo,Mohr,variaciones sobre un tema suizo
+105,Con banda,Jota aragonesa,Sarasate,tabla,Jota aragonesa,Sarasate,jota aragonesa
+105,Con banda,Pasacalle “El barrio de la Viña” de “Cádiz”,Chueca y Valverde,tabla,Pasacalle “El barrio de la Viña” de “Cádiz,Chueca y Valverde,pasacalle el barrio de la vina de cadiz
+105,Con banda,Scherzo burlesco,P. Martini,tabla,Scherzo burlesco,Martini,scherzo burlesco
+105,Con banda,Jota de “Gigantes y cabezudos”,Caballero,tabla,Jota de Gigantes y cabezudos,Caballero,jota de gigantes y cabezudos
+107,Con banda,Marcha española,Gómez,tabla,Marcha española,Gómez,marcha espanola
+107,Con banda,La marsellesa (fragmentos),Caballero,tabla,La marsellesa,Caballero,la marsellesa
+107,Con banda,Les fogueres de San Chuán (pasodoble humorístico),Torregrosa,tabla,Les fogueres de San Chuán,Torregrosa,les fogueres de san chuan
+107,Con banda,Doña Francisquita (selección),Vives,tabla,Doña Francisquita,Vives,dona francisquita
+107,Con banda,Himno al Sol de la ópera “Iris”,Mascagni,tabla,Himno al Sol de la ópera “Iris,Mascagni,himno al sol de la opera iris
+107,Con banda,La pirroquia,Benedito,tabla,La parroquia,Benedito,la parroquia
+107,Con banda,Canción de marineros,B. Fernández,tabla,Canción de marineros,B. Fernández,cancion de marineros
+107,Con banda,La siesta,Morera,tabla,La siesta,Morera,la siesta
+107,Con banda,"El barberillo de Lavapiés (canción, dúo y coro de costureras)",Barbieri,tabla,El barberillo de Lavapiés,Barbieri,el barberillo de lavapies
+107,Con banda,El molinero de Subiza,Oudrid,tabla,El molinero de Subiza,Oudrid,el molinero de subiza
+109,Sola,Piezas?,,tabla,Piezas?,,piezas
+109,Sola,Caro home de “Rigoletto”,Verdi,tabla,Caro home de “Rigoletto,Verdi,caro home de rigoletto
+109,Sola,Romanza de Marina (¿ópera de “Marina”?),Arrieta?,tabla,Romanza de Marina,Arrieta?,romanza de marina
+109,Sola,Cavatina (Una voce poco fa?),Rossini,tabla,Cavatina,Rossini,cavatina
+112,Sola,Canciones regionales,,tabla,Canciones regionales,,canciones regionales
+113,Con orquesta,Ifigenia en Áulide (obertura),Gluck,tabla,Ifigenia en Áulide (obertura),Gluck,ifigenia en aulide obertura
+113,Con orquesta,Coro de marineros de “El buque fantasma”,Wagner,tabla,Coro de marineros de “El buque fantasma,Wagner,coro de marineros de el buque fantasma
+113,Con orquesta,Coro de hilanderas de “El buque fantasma”,Wagner,tabla,Coro de hilanderas de “El buque fantasma,Wagner,coro de hilanderas de el buque fantasma
+113,Con orquesta,La derrota de Sennacherib,Moussorgsky,tabla,La derrota de Sennacherib,Moussorgsky,la derrota de sennacherib
+113,Con orquesta,Scherzo burlesco,Martini,tabla,Scherzo burlesco,Martini,scherzo burlesco
+113,Con orquesta,Magnificat,Bach,tabla,Magnificat,J. S. Bach,magnificat
+113,Con orquesta,Canción de la Juventud de “Doña Francisquita”,Vives,tabla,Canción de la Juventud de “Doña Francisquita,Vives,cancion de la juventud de dona francisquita
+114,Sola,Cantos de boda (Salamanca),Benedito,tabla,Cantos de boda,Benedito,cantos de boda
+114,Sola,Baile a lo alto (León),Benedito,tabla,Baile a lo alto,Benedito,baile a lo alto
+114,Sola,La pastorcilla (Cataluña),Vives,tabla,La pastorcilla,Vives,la pastorcilla
+114,Sola,"Vite, vite, vite (Asturias)",Benedito,tabla,"Vite, vite, vite",Benedito,vite vite vite
+114,Sola,Alalá y pandeirada (Galicia),Benedito,tabla,Alalá y pandeirada,Benedito,alala y pandeirada
+114,Sola,La siesta (Cataluña),Morera,tabla,La siesta,Morera,la siesta
+114,Sola,Scherzo burlesco (siglo XVIII),P. Martini,tabla,Scherzo burlesco,Martini,scherzo burlesco
+114,Sola,Así cantan los chicos,Guridi,tabla,Así cantan los chicos,Guridi,asi cantan los chicos
+114,Sola,La parroquia (Extremadura),Benedito,tabla,La parroquia,Benedito,la parroquia
+114,Sola,Los pastores (Castilla),Benedito,tabla,Los pastores,Benedito,los pastores
+114,Sola,Canción de marineros (Asturias),B. Fernández,tabla,Canción de marineros,B. Fernández,cancion de marineros
+114,Sola,El carbonero (Castilla),Bendito,tabla,El carbonero,Bendito,el carbonero
+114,Sola,Tres villancicos de Navidad,Benedito,tabla,Tres villancicos de Navidad,Benedito,tres villancicos de navidad
+114,Sola,Aleluya (oratorio del Mesías),Haendel,tabla,Aleluya (de El Mesías),Haendel,aleluya de el mesias
+115,Con orquesta,Fragmentos de Magnificat,Bach,tabla,Magnificat,J. S. Bach,magnificat
+115,Con orquesta,Novena Sinfonía,Beethoven,tabla,Novena sinfonía,Beethoven,novena sinfonia
+116,Con orquesta,Piezas para soprano y orquesta,Toldrá,tabla,Piezas para soprano y orquesta,Toldrá,piezas para soprano y orquesta
+116,Con orquesta,La vida breve,Falla,tabla,La vida breve,Falla,la vida breve
+116,Con orquesta,Así cantan los chicos,Guridi,tabla,Así cantan los chicos,Guridi,asi cantan los chicos
+118,Con banda,El Dos de Mayo (pasodoble),Chueca,tabla,El Dos de Mayo,Chueca,el dos de mayo
+118,Con banda,Obertura de “Guzmán el Bueno”,Bretón,tabla,Obertura de “Guzmán el Bueno,Bretón,obertura de guzman el bueno
+118,Con banda,Fantasía de “La rosa del azafrán”,Guerrero,tabla,Fantasía de “La rosa del azafrán,Guerrero,fantasia de la rosa del azafran
+118,Con banda,Canción de la maja de “Madrid”,Villa,tabla,Canción de la maja de “Madrid,Villa,cancion de la maja de madrid
+118,Con banda,Alaláas y pandeirada (canción popular de Galicia),Benedito,tabla,Alalá y pandeirada,Benedito,alala y pandeirada
+118,Con banda,Romance morisco siglo XV,Mudarra,tabla,Romance morisco siglo XV,Mudarra,romance morisco siglo xv
+118,Con banda,La trucha,Schubert,tabla,La trucha,Schubert,la trucha
+118,Con banda,Los tres tambores (canción popular de Cataluña),Lambert,tabla,Los tres tambores,Lambert,los tres tambores
+118,Con banda,La pirroquia,Benedito,tabla,La parroquia,Benedito,la parroquia
+118,Con banda,Bolero de “Los diamantes de la Corona”,Barbieri,tabla,Los diamantes de la corona,Barbieri,los diamantes de la corona
+118,Con banda,Marcha de “Tannhauser”,Wagner,tabla,Marcha de “Tannhauser,Wagner,marcha de tannhauser
+119,Sola,La pirroquia,Benedito,tabla,La parroquia,Benedito,la parroquia
+119,Sola,Los pastores,Benedito,tabla,Los pastores,Benedito,los pastores
+119,Sola,Bolero de “Los diamantes de la Corona”,Barbieri,tabla,Los diamantes de la corona,Barbieri,los diamantes de la corona
+121,Con banda,El Liberal (pasodoble),Pérez Zúñiga,tabla,El Liberal,Pérez Zúñiga,el liberal
+121,Con banda,Obertura de “Cleopatra”,Mancinelli,tabla,Obertura de “Cleopatra,Mancinelli,obertura de cleopatra
+121,Con banda,Cantos de boda (Salamanca),Benedito,tabla,Cantos de boda,Benedito,cantos de boda
+121,Con banda,Alalá de Monforte,Benedito,tabla,Alalá de Monforte,Benedito,alala de monforte
+121,Con banda,Los tres tambores,Lamben,tabla,Los tres tambores,Lambert,los tres tambores
+121,Con banda,Introducción y seguidillas de “El Cristo de la Vega”,Villa,tabla,Introducción y seguidillas de “El Cristo de la Vega,Villa,introduccion y seguidillas de el cristo de la vega
+121,Con banda,Fantasía de “Los de Aragón”,Serrano,tabla,Fantasía de “Los de Aragón,Serrano,fantasia de los de aragon
+121,Con banda,Cae la nieve (Asturias),Fernández,tabla,Cae la nieve,Fernández,cae la nieve
+121,Con banda,Paño moruno,Schindler,tabla,Paño moruno,Schindler,pano moruno
+121,Con banda,La siesta,Morera,tabla,La siesta,Morera,la siesta
+121,Con banda,Danzas guerreras de “El príncipe Igor”,Borodin,tabla,El príncipe Igor (fragmentos),Borodin,el principe igor fragmentos
+122,Con banda,Canciones a voces solas,,tabla,Canciones a voces solas,,canciones a voces solas
+122,Con banda,Canciones para coro y banda,,tabla,Canciones para coro y banda,,canciones para coro y banda
+125,Con orquesta,Parsifal (preludio),Wagner,tabla,Parsifal,Wagner,parsifal
+125,Con orquesta,Sigfredo (Los murmullos de la selva),Wagner,tabla,Sigfredo,Wagner,sigfredo
+125,Con orquesta,Tanhauser (Obertura),Wagner,tabla,Tanhauser,Wagner,tanhauser
+125,Con orquesta,Magnificat,J.S.Bach,tabla,Magnificat,J. S. Bach,magnificat
+125,Con orquesta,O del mío dolce ardor (“Lieder”),Gluck,tabla,O del mío dolce ardor,Gluck,o del mio dolce ardor
+125,Con orquesta,Wohin (“Lieder”),Schubert,tabla,Wohin,Schubert,wohin
+125,Con orquesta,Las bodas de Fígaro (Aria de Cherubino) (“Lieder”),Mozart,tabla,Las bodas de Fígaro (Aria de Cherubino),Mozart,las bodas de figaro aria de cherubino
+125,Con orquesta,"Fantasía para piano, coros y orquesta",Beethoven,tabla,"Fantasía para piano, coros y orquesta, op. 80",Beethoven,fantasia para piano coros y orquesta op 80
+126,Con orquesta,Himno de alabanza,,biografía,Himno de alabanza,Mendelssohn,himno de alabanza
+126,Con orquesta,Popule Meus,,biografía,Popule Meus,T.L. de Victoria,popule meus
+126,Con orquesta,Oratorio del Mesías,,biografía,El Mesías,Haendel,el mesias
+126,Con orquesta,Tota Pulchra,,biografía,Tota Pulchra,,tota pulchra
+127,Con orquesta,Requiem,,biografía,Réquiem,Mozart,requiem
+127,Con orquesta,Tres coros del siglo XVI,Parece que dirigió Benedito,biografía,Tres coros del siglo XVI,Parece que dirigió Benedito,tres coros del siglo xvi
+130,Con orquesta,La Procesión Nocturna,Henri Rabaud,biografía,La Procesión Nocturna,Henri Rabaud,la procesion nocturna
+130,Con orquesta,Los maestros cantores,,biografía,Los maestros cantores,,los maestros cantores
+130,Con orquesta,La revoltosa,R. Chapí,biografía,La revoltosa,Chapí,la revoltosa
+130,Con orquesta,El adiós a la vida,,biografía,El adiós a la vida,,el adios a la vida
+130,Con orquesta,Tosca,,biografía,Tosca,,tosca
+130,Con orquesta,Fausto,Sr. Lázaro,biografía,Fausto,Sr. Lázaro,fausto
+130,Con orquesta,La donna è mobile,,biografía,La donna è mobile,,la donna e mobile
+130,Con orquesta,Rigoletto,Sr. Lázaro,biografía,Rigoletto,Sr. Lázaro,rigoletto
+130,Con orquesta,La carta,,biografía,La carta,,la carta
+130,Con orquesta,Gigantes y cabezudos,,biografía,Jota de Gigantes y cabezudos,Caballero,jota de gigantes y cabezudos
+130,Con orquesta,Caro nome,,biografía,Caro nome,,caro nome
+130,Con orquesta,Il Sonno,,biografía,Il Sonno,,il sonno
+130,Con orquesta,Manon,Sr. Lázaro,biografía,Manon,Sr. Lázaro,manon
+130,Con orquesta,Africana,Oh Paradiso,biografía,Africana,Oh Paradiso,africana
+130,Con orquesta,Himno a la Naturaleza,Beethoven,biografía,Himno a la Naturaleza,Beethoven,himno a la naturaleza
+130,Con orquesta,La derrota de Sennacherib,Moussorgsky,biografía,La derrota de Sennacherib,Moussorgsky,la derrota de sennacherib
+130,Con orquesta,1812,Tschaikowsky,biografía,1812 (obertura solemne),Tchaikovsky,1812 obertura solemne
+135,Sola,Cuarteto en Fa menor,Oreste Camarca,tabla,Cuarteto en Fa menor,Oreste Camarca,cuarteto en fa menor
+135,Sola,Sexteto en si menor,Oreste Camarca,tabla,Sexteto en si menor,Oreste Camarca,sexteto en si menor
+142,Con orquesta,Sinfonía incompleta,,biografía,Sinfonía incompleta,,sinfonia incompleta
+142,Con orquesta,Gloria,,biografía,Gloria,,gloria
+142,Con orquesta,misa en mi bemol,,biografía,misa en mi bemol,,misa en mi bemol
+142,Con orquesta,Novena Sinfonía,,biografía,Novena sinfonía,Beethoven,novena sinfonia
+143,Con orquesta,Canción Luis XIII,,biografía,Canción Luis XIII,,cancion luis xiii
+143,Con orquesta,Pavana,,biografía,Pavana,Fauré,pavana
+143,Con orquesta,Quien amores tiene,,biografía,Quien amores tiene,,quien amores tiene
+143,Con orquesta,Con qué la lavaré,,biografía,Con qué la lavaré,,con que la lavare
+143,Con orquesta,En la fuente del rosel,,biografía,En la fuente del rosel,,en la fuente del rosel
+143,Con orquesta,"De los álamos vengo, madre",,biografía,"De los álamos vengo, madre",,de los alamos vengo madre
+143,Con orquesta,"¡O![sic.], qué bien que baila Gil",,biografía,"¡O![sic.], qué bien que baila Gil",,o sic que bien que baila gil
+143,Con orquesta,Acis y Galatea,,biografía,Acis y Galatea,,acis y galatea
+144,Con orquesta,Ifigenia en aulide (obertura),Gluck-Wagner,tabla,Ifigenia en Áulide (obertura),Gluck,ifigenia en aulide obertura
+144,Con orquesta,Coral variado (de la cantata 140),J.S.Bach,tabla,Cantata 140 (coral variado),J. S. Bach,cantata 140 coral variado
+144,Con orquesta,"Trío-sonata en la menor (Op.1 nº3) para violín, viola da gamba y cembalo",Dietrich-Buxtehude,tabla,"Tríosonata en la menor (Op.1 nº3) para violín, viola da gamba y cembalo",Dietrich-Buxtehude,triosonata en la menor op 1 n 3 para violin viola da gamba y cembalo
+144,Con orquesta,"Concierto nº3 para quintón, viola da gamba y cembalo",Jean-Philippe Rameau,tabla,"Concierto nº3 para quintón, viola da gamba y cembalo",Jean-Philippe Rameau,concierto n 3 para quinton viola da gamba y cembalo
+144,Con orquesta,"«Magnificat» para solistas, coros y orquestas",J.S.Bach,tabla,Magnificat,J. S. Bach,magnificat
+145,Con orquesta,Rosamunda,Schubert,tabla,Rosamunda,Schubert,rosamunda
+145,Con orquesta,Andante cantábile (del cuarteto en re) para instrumentos de arco,Tschaikowsky,tabla,Andante cantabile del cuarteto en re,Tchaikovsky,andante cantabile del cuarteto en re
+145,Con orquesta,Nueva Patria,Grieg,tabla,Nueva patria,Grieg,nueva patria
+145,Con orquesta,La noche de Navidad (oratorio),J. Lamote de Grignon,tabla,La noche de Navidad,J. Lamote de Grignon,la noche de navidad
+146,Con orquesta,Canción rusa,Rimsky-Korsakow,tabla,Canción rusa,Rimsky-Korsakow,cancion rusa
+146,Con orquesta,Impresiones de España,R. Franco,tabla,Impresiones de España,R. Franco,impresiones de espana
+146,Con orquesta,Tres canciones para coro mixto «a capella»: La trucha,Schubert,tabla,Tres canciones para coro mixto «a capella»: La trucha,Schubert,tres canciones para coro mixto a capella la trucha
+146,Con orquesta,Tres canciones para coro mixto «a capella»: Leyenda,Tschaikowsky,tabla,Tres canciones para coro mixto «a capella»: Leyenda,Tschaikowsky,tres canciones para coro mixto a capella leyenda
+146,Con orquesta,Tres canciones para coro mixto «a capella»: Los tres tambores (popular de Cataluña),Lambert,tabla,Tres canciones para coro mixto «a capella»: Los tres tambores,Lambert,tres canciones para coro mixto a capella los tres tambores
+146,Con orquesta,«1812» (Obertura solemne),Tschaikowsky,tabla,1812 (obertura solemne),Tchaikovsky,1812 obertura solemne
+146,Con orquesta,Egmont (Obertura),Beethoven,tabla,Egmont,Beethoven,egmont
+146,Con orquesta,"Fantasía para piano, coros y orquesta",Beethoven,tabla,"Fantasía para piano, coros y orquesta, op. 80",Beethoven,fantasia para piano coros y orquesta op 80
+147,Con orquesta,Tu eres la paz,Schubert-Breton,tabla,Tu eres la paz,Schubert-Breton,tu eres la paz
+147,Con orquesta,Requiem (hasta la Lacrimosa),Mozart,tabla,Réquiem,Mozart,requiem
+147,Con orquesta,Popule meus. Siglo XVI,T.L. de Victoria,tabla,Popule meus. Siglo XVI,T.L. de Victoria,popule meus siglo xvi
+147,Con orquesta,Tota Pulcra. Siglo XVI,Anónimo,tabla,Tota Pulcra. Siglo XVI,Anónimo,tota pulcra siglo xvi
+147,Con orquesta,O Magnum Misterium. Siglo XVI,T.L de Victoria,tabla,O Magnum Misterium. Siglo XVI,T.L de Victoria,o magnum misterium siglo xvi
+147,Con orquesta,Gallia (Lamentación),Gounod,tabla,Gallia,Gounod,gallia
+150,Con orquesta,La Procesión del Rocío,Turina,tabla,La Procesión del Rocío,Turina,la procesion del rocio
+150,Con orquesta,Intermedio de «Goyescas»,Granados,tabla,Intermedio de «Goyescas,Granados,intermedio de goyescas
+150,Con orquesta,Rondalla aragonesa,Granados,tabla,Rondalla aragonesa,Granados,rondalla aragonesa
+150,Con orquesta,Danza del Fuego,Falla,tabla,Danza del Fuego,Falla,danza del fuego
+150,Con orquesta,Navarra,Albéniz,tabla,Navarra,Albéniz,navarra
+150,Con orquesta,Triana,Albéniz,tabla,Triana,Albéniz,triana
+150,Con orquesta,Canciones españolas del siglo XVI:,Anónimo,tabla,Canciones españolas del siglo XVI:,Anónimo,canciones espanolas del siglo xvi
+150,Con orquesta,Canciones folklóricas españolas:,B. Fernández,tabla,Canciones folklóricas españolas:,B. Fernández,canciones folkloricas espanolas
+150,Con orquesta,Coral variado en la Cantata 140,Bach,tabla,Cantata 140 (coral variado),J. S. Bach,cantata 140 coral variado
+150,Con orquesta,Himno a la Naturaleza,Beethoven,tabla,Himno a la Naturaleza,Beethoven,himno a la naturaleza
+150,Con orquesta,La nueva patria,Grieg,tabla,Nueva patria,Grieg,nueva patria
+150,Con orquesta,Gran Jota «La Dolores»,Bretón,tabla,Gran Jota «La Dolores,Bretón,gran jota la dolores
+151,Sola,Viejo Noël Provenzal (siglo XVII),Saboly,tabla,Viejo Noël Provenzal,Saboly,viejo noel provenzal
+151,Sola,Adestes Fideles (villancico religioso siglo XVII),Har. P. Otaño,tabla,Adestes Fideles,Har. P. Otaño,adestes fideles
+151,Sola,El sueño del Niño Jesús (Noël popular francés),A.C.Benedito,tabla,El sueño del Niño Jesús,A.C.Benedito,el sueno del nino jesus
+151,Sola,Mecinedo al Niño Jesús,César Franck,tabla,Mecinedo al Niño Jesús,César Franck,mecinedo al nino jesus
+151,Sola,Leyenda,Tschaikowsky,tabla,Leyenda,Tschaikowsky,leyenda
+151,Sola,Campanas de Nochebuena (weihnachts lied alemán),A.C.Benedito,tabla,Campanas de Nochebuena,A.C.Benedito,campanas de nochebuena
+151,Sola,Villancicos españoles:,Anónimo,tabla,Villancicos españoles:,Benedito,villancicos espanoles
+152,Con orquesta,El Carnaval romano (Obertura),Berlioz,tabla,El Carnaval romano,Berlioz,el carnaval romano
+152,Con orquesta,Concierto para piano y orquesta,Haydn,tabla,Concierto para piano y orquesta,Haydn,concierto para piano y orquesta
+152,Con orquesta,El Mar,Debussy,tabla,El Mar,Debussy,el mar
+152,Con orquesta,Sinfonía Fausto,Liszt,tabla,Sinfonía Fausto,Liszt,sinfonia fausto
+153,Con orquesta,El Rey Esteban (Obertura op.117),Beethoven,tabla,El Rey Esteban,Beethoven,el rey esteban
+153,Con orquesta,"Fantasía para piano, coro y orquesta, op.80",Beethoven,tabla,"Fantasía para piano, coros y orquesta, op. 80",Beethoven,fantasia para piano coros y orquesta op 80
+153,Con orquesta,"Egmont (obertura) para orquesta, op.84",Beethoven,tabla,"Egmont (obertura) para orquesta, op.84",Beethoven,egmont obertura para orquesta op 84
+153,Con orquesta,La Gloria de Dios op. 48,Beethoven,tabla,La Gloria de Dios op. 48,Beethoven,la gloria de dios op 48
+153,Con orquesta,Mar en calma y feliz viaje op.112,Beethoven,tabla,Mar en calma y feliz viaje op.112,Beethoven,mar en calma y feliz viaje op 112
+153,Con orquesta,Canción elegíaca op. 118,Beethoven,tabla,Canción elegíaca op. 118,Beethoven,cancion elegiaca op 118
+153,Con orquesta,Las ruinas de Atenas op. 114,Beethoven,tabla,Las ruinas de Atenas op. 114,Beethoven,las ruinas de atenas op 114
+154,Con orquesta,Magnificat,J.S. Bach,tabla,Magnificat,J. S. Bach,magnificat
+154,Con orquesta,"Novena sinfonía, op.121",Beethoven,tabla,Novena sinfonía,Beethoven,novena sinfonia
+155,Con orquesta,"El Mesías, Fragmentos del Oratorio (Coros y Orquesta)",Haendel,tabla,El Mesías,Haendel,el mesias
+155,Con orquesta,«Nochebuena» (Fragmentos de la ópera),Rimsky-Korsakow,tabla,Nochebuena,Rimsky-Korsakow,nochebuena
+155,Con orquesta,Andante Cantabile del cuarteto en re,Tschaikowsky,tabla,Andante cantabile del cuarteto en re,Tchaikovsky,andante cantabile del cuarteto en re
+155,Con orquesta,«1812» Obertura solemne,Tshaikowsky,tabla,1812 (obertura solemne),Tchaikovsky,1812 obertura solemne
+156,Con orquesta,Canción Rusa (De la Suite Mlada) (Cortejo),Rimsky-Korsakow,tabla,Canción Rusa (De la Suite Mlada),Rimsky-Korsakow,cancion rusa de la suite mlada
+156,Con orquesta,Nochebuena (Fragmentos de la Ópera),Rimsky-Korsakow,tabla,Nochebuena,Rimsky-Korsakow,nochebuena
+156,Con orquesta,Danzas Guerreras de El Príncipe,Igor Borodín,tabla,El príncipe Igor (fragmentos),Borodin,el principe igor fragmentos
+156,Con orquesta,Concierto en mi bemol mayor (op.16),Bortkiewiez,tabla,Concierto en mi bemol mayor,Bortkiewiez,concierto en mi bemol mayor
+156,Con orquesta,Cante Indio de la Ópera “Sadko”,Rimsky-Korsakow,tabla,Cante Indio de la Ópera “Sadko,Rimsky-Korsakow,cante indio de la opera sadko
+156,Con orquesta,Andante Cantabile del Cuarteto en re,Tschaikowsky,tabla,Andante cantabile del cuarteto en re,Tchaikovsky,andante cantabile del cuarteto en re
+156,Con orquesta,«1812» (Obertura Solemne),Tschaikowsky,tabla,1812 (obertura solemne),Tchaikovsky,1812 obertura solemne
+157,Con orquesta,Parsifal (Preludio),Wagner,tabla,Parsifal,Wagner,parsifal
+157,Con orquesta,Coral variado de la Cantata 140,J.S. Bach,tabla,Cantata 140 (coral variado),J. S. Bach,cantata 140 coral variado
+157,Con orquesta,El mesías. Oratorio (Aleluya),Haendel,tabla,El Mesías,Haendel,el mesias
+157,Con orquesta,Novena Sinfonía (Op. 121),Beethoven,tabla,Novena sinfonía,Beethoven,novena sinfonia
+158,Con orquesta,Pepita Giménez (Intermedio),Albéniz,tabla,Pepita Giménez,Albéniz,pepita gimenez
+158,Con orquesta,Nocturnos «Nubes» y «Fiestas»,Debussy,tabla,Nocturnos «Nubes» y «Fiestas,Debussy,nocturnos nubes y fiestas
+158,Con orquesta,El aprendiz de brujo (Scherzo),Dukas,tabla,El aprendiz de brujo,Dukas,el aprendiz de brujo
+158,Con orquesta,Concierto en «mi menor»,S. Borkyewiez,tabla,Concierto en «mi menor,S. Borkyewiez,concierto en mi menor
+158,Con orquesta,Tristan e Iseo (Preludio y muerte de Iseo),Wagner,tabla,Tristan e Iseo,Wagner,tristan e iseo
+158,Con orquesta,El Buque Fantasma (Obertura),Wagner,tabla,El buque fantasma,Wagner,el buque fantasma
+159,Con orquesta,Canción Rusa,Rimsky-Korsakow,tabla,Canción Rusa,Rimsky-Korsakow,cancion rusa
+159,Con orquesta,Nochebuena (Fragmentos de la Opera),Rimsky-Korsakow,tabla,Nochebuena,Rimsky-Korsakow,nochebuena
+159,Con orquesta,El Príncipe Ígor (Danzas guerreras),Borodine,tabla,El príncipe Igor (fragmentos),Borodin,el principe igor fragmentos
+159,Con orquesta,Sexta sinfonía (Patética),Tschaikowsky,tabla,Sexta sinfonía,Tschaikowsky,sexta sinfonia
+159,Con orquesta,Canción India (de la Ópera «Sadko»),Rimsky-Korsakow,tabla,Canción India,Rimsky-Korsakow,cancion india
+159,Con orquesta,"Andante cantábile, del cuarteto en «re»",Tschaikowsky,tabla,Andante cantabile del cuarteto en re,Tchaikovsky,andante cantabile del cuarteto en re
+159,Con orquesta,«1812» (Obertura solemnte),Tschaikowsky,tabla,1812 (obertura solemne),Tchaikovsky,1812 obertura solemne
+160,Sola,Paloma del palomar,Asturias,tabla,Paloma del palomar,Benedito,paloma del palomar
+160,Sola,Era feliz la niña,Vasconia,tabla,Era feliz la niña,Guridi,era feliz la nina
+160,Sola,En toda la quintana,Asturias,tabla,En toda la quintana,,en toda la quintana
+160,Sola,Canción de siega,Salamanca,tabla,Canción de siega,R. Benedito,cancion de siega
+160,Sola,La Pirroquia,Extremadura,tabla,La parroquia,Benedito,la parroquia
+160,Sola,Alalás y pandeirada,Galicia,tabla,Alalá y pandeirada,Benedito,alala y pandeirada
+160,Sola,Riverana,Salamanca,tabla,Riberana,Lloret,riberana
+160,Sola,Cantos de boda,León,tabla,Cantos de boda,Benedito,cantos de boda
+160,Sola,La mozuela de Camasobres,Palencia,tabla,La mozuela de Camasobres,A.Guzmán Ricci,la mozuela de camasobres
+160,Sola,La pastoreta,Cataluña,tabla,La pastoreta,,la pastoreta
+160,Sola,La siesta,Cataluña,tabla,La siesta,Morera,la siesta
+160,Sola,Brindis,Mozart,tabla,Brindis,Mozart,brindis
+160,Sola,La trucha,Schubert,tabla,La trucha,Schubert,la trucha
+160,Sola,Romance,Mudarra,tabla,Romance,Mudarra,romance
+160,Sola,Bolero,Andalucía,tabla,Bolero,Barbieri,bolero
+160,Sola,En el lavadero,Andalucía,tabla,En el lavadero,R. Benedito,en el lavadero
+160,Sola,Señor zapateritero,Andalucía,tabla,Señor zapateritero,Benedito,senor zapateritero
+161,Con orquesta,Parsifal (Preludio),Wagner,tabla,Parsifal,Wagner,parsifal
+161,Con orquesta,"Coral variado, de la cantata 140",Bach,tabla,Cantata 140 (coral variado),J. S. Bach,cantata 140 coral variado
+161,Con orquesta,Aleluya (de «El Mesías»),Haendel,tabla,Aleluya (de El Mesías),Haendel,aleluya de el mesias
+161,Con orquesta,Novena Sinfonía Op.121,Beethoven,tabla,Novena sinfonía,Beethoven,novena sinfonia
+162,Con orquesta,La Gruta de Fingal (Obertura),Mendelssohn,tabla,La Gruta de Fingal,Mendelssohn,la gruta de fingal
+162,Con orquesta,El vuelo del Moscardón,Rimsky-Korsakow,tabla,El vuelo del Moscardón,Rimsky-Korsakow,el vuelo del moscardon
+162,Con orquesta,Música de escena para Dulcinea (Farsa heroica) (Audición integral),Halftter,tabla,Música de escena para Dulcinea (Farsa heroica),Halftter,musica de escena para dulcinea farsa heroica
+162,Con orquesta,"Octava Sinfonía, el «la» mayor",Beethoven,tabla,"Octava Sinfonía, el «la» mayor",Beethoven,octava sinfonia el la mayor
+162,Con orquesta,Chopin,Halffter,tabla,Chopin,Halffter,chopin
+162,Con orquesta,Rapsodia portuguesa,Halffter,tabla,Rapsodia portuguesa,Halffter,rapsodia portuguesa
+162,Con orquesta,La Valse (poema coreográfico),Ravel,tabla,La Valse,Ravel,la valse
+163,Con orquesta,Himno a la naturaleza,Beethoven,tabla,Himno a la naturaleza,Beethoven,himno a la naturaleza
+163,Con orquesta,Nueva Patria,Grieng,tabla,Nueva patria,Grieg,nueva patria
+163,Con orquesta,Marcha de las Ruinas de Atenas,Beethoven,tabla,Marcha de las Ruinas de Atenas,Beethoven,marcha de las ruinas de atenas
+163,Con orquesta,1ª Sinfonía,Beethoven,tabla,1ª Sinfonía,Beethoven,1 sinfonia
+163,Con orquesta,El Mesías- Fragmentos,Haendel,tabla,El Mesías,Haendel,el mesias
+164,Con orquesta,Orfeo (ópera en tres actos),Gluck y Calzabigi,tabla,Orfeo,Gluck y Calzabigi,orfeo
+165,Con orquesta,5ª Sinfonía en mi menor,Tschaikowsky,tabla,5ª Sinfonía en mi menor,Tschaikowsky,5 sinfonia en mi menor
+165,Con orquesta,Así cantan los chicos (3 escenas infantiles),Guridi,tabla,Así cantan los chicos,Guridi,asi cantan los chicos
+165,Con orquesta,La Meiga,Guridi,tabla,La Meiga,Guridi,la meiga
+166,Sola,El barrio de la viña (de la zarzuela «Cádiz»),Chueca y Valverde,tabla,El barrio de la viña,Chueca y Valverde,el barrio de la vina
+166,Sola,Segudillas de las lavanderas («El chaleco blanco»),Chueca,tabla,Segudillas de las lavanderas,Chueca,segudillas de las lavanderas
+166,Sola,Madrid (Canción de la Maja),R. Villa,tabla,Madrid,R. Villa,madrid
+166,Sola,Popule Meus,T.L. de Victoria,tabla,Popule Meus,T.L. de Victoria,popule meus
+166,Sola,Leyenda,Tschaikowsky,tabla,Leyenda,Tschaikowsky,leyenda
+166,Sola,Salmo 150,C. Franck,tabla,Salmo 150,C. Franck,salmo 150
+166,Sola,La trucha,F. Schubert,tabla,La trucha,Schubert,la trucha
+166,Sola,Himno a la Primavera,Eduardo Aunós,tabla,Himno a la Primavera,Eduardo Aunós,himno a la primavera
+166,Sola,La mozuela de Camasobres (Castilla),A.Guzmán Ricci,tabla,La mozuela de Camasobres,A.Guzmán Ricci,la mozuela de camasobres
+166,Sola,Canción de siega (Salamanca),R. Benedito,tabla,Canción de siega,R. Benedito,cancion de siega
+166,Sola,Cae la nieve (Asturias),B. Fernández,tabla,Cae la nieve,Fernández,cae la nieve
+166,Sola,Era feliz la niña (Vasconia),J. Guridi,tabla,Era feliz la niña,Guridi,era feliz la nina
+166,Sola,En el lavadero (Andalucía),R. Benedito,tabla,En el lavadero,R. Benedito,en el lavadero
+166,Sola,Señor zapaterito (Andalucía),R. Benedito,tabla,Señor zapateritero,Benedito,senor zapateritero
+166,Sola,La siesta (Cataluña),Morera,tabla,La siesta,Morera,la siesta
+167,Con orquesta,Fragmentos del Mesías (Oratorio de Navidad),Haendel,tabla,El Mesías,Haendel,el mesias
+167,Con orquesta,Adestes Fideles,Arm. N. Otaño,tabla,Adestes Fideles,Har. P. Otaño,adestes fideles
+167,Con orquesta,Villancico provenzal,Popular francés,tabla,Villancico provenzal,Popular francés,villancico provenzal
+167,Con orquesta,Pues andáis en las palmas,Padre Massana,tabla,Pues andáis en las palmas,Padre Massana,pues andais en las palmas
+167,Con orquesta,Canción de la zambomba,Benedito,tabla,Canción de la zambomba,Benedito,cancion de la zambomba
+167,Con orquesta,El mismo demonio,R. Chapí,tabla,El mismo demonio,R. Chapí,el mismo demonio
+167,Con orquesta,Gloria in excelsis deo,Pergolesse,tabla,Gloria in excelsis deo,Pergolesse,gloria in excelsis deo
+167,Con orquesta,"¡Oh, noche santa!",Adam,tabla,"¡Oh, noche santa!",Adam,oh noche santa
+170,Con orquesta,Fragmentos de El Mesías (oratorio de Navidad),Haendel,tabla,El Mesías,Haendel,el mesias
+170,Con orquesta,La Navidad. Poema infantil,Burgmein,tabla,La Navidad. Poema infantil,Burgmein,la navidad poema infantil
+170,Con orquesta,La virgen duerme al niño,César Frank,tabla,La virgen duerme al niño,César Frank,la virgen duerme al nino
+170,Con orquesta,Divino Zagal,Ramón Medina,tabla,Divino Zagal,Ramón Medina,divino zagal
+170,Con orquesta,Pues andáis en las palmas,Padre Massana,tabla,Pues andáis en las palmas,Padre Massana,pues andais en las palmas
+170,Con orquesta,Con el frío tiritando,R. Benedito,tabla,Con el frío tiritando,R. Benedito,con el frio tiritando
+170,Con orquesta,El mismo demonio,R. Chapí,tabla,El mismo demonio,R. Chapí,el mismo demonio
+170,Con orquesta,La anunciación. Fragmento del oratorio Christus,F. Listz,tabla,La anunciación. Fragmento del oratorio Christus,F. Listz,la anunciacion fragmento del oratorio christus
+170,Con orquesta,"¡Oh, noche santa!",Adam,tabla,"¡Oh, noche santa!",Adam,oh noche santa
+171,Sola,La siesta,Morera,tabla,La siesta,Morera,la siesta
+171,Sola,En el lavadero (Andalucía),Benedito,tabla,En el lavadero,R. Benedito,en el lavadero
+171,Sola,Maite (Vasconia),Sorozábal,tabla,Maite,Sorozábal,maite
+171,Sola,La parroquia (humorística de Extremadura),Benedito,tabla,La parroquia,Benedito,la parroquia
+171,Sola,Canto de siega (Salamanca),Benedito,tabla,Canción de siega,R. Benedito,cancion de siega
+171,Sola,Señor zapateritero (Andalucía),Benedito,tabla,Señor zapateritero,Benedito,senor zapateritero
+171,Sola,Paloma del Palomar (Asturias),Benedito,tabla,Paloma del Palomar,Benedito,paloma del palomar
+171,Sola,Dos cantos religiosos:,Anónimo,tabla,Dos cantos religiosos:,Anónimo,dos cantos religiosos
+171,Sola,Cantos de boda (Salamanca),Benedito,tabla,Cantos de boda,Benedito,cantos de boda
+171,Sola,Riberana (Salamanca),Lloret,tabla,Riberana,Lloret,riberana
+171,Sola,Alalás y pandeirada (Galicia),Benedito,tabla,Alalá y pandeirada,Benedito,alala y pandeirada
+171,Sola,Las torrás (Madrid),Benedito,tabla,Las torrás,Benedito,las torras
+171,Sola,La sardana de las monjas,Morera,tabla,La sardana de las monjas,Morera,la sardana de las monjas

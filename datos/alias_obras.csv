@@ -1,0 +1,29 @@
+﻿patron_clave,titulo_canonico,compositor_canonico
+^(el mesias|fragmentos (de el|del) mesias|oratorio del mesias),El Mesías,Haendel
+^aleluya,Aleluya (de El Mesías),Haendel
+^(magnificat|fragmentos de magnificat|sicut locutus),Magnificat,J. S. Bach
+^(novena( sinfonia)?$|sinfonia n 9|novena sinfonia),Novena sinfonía,Beethoven
+^(cantata 140|coral variado),Cantata 140 (coral variado),J. S. Bach
+^requiem,Réquiem,Mozart
+^fantasia (op 80 )?para piano,"Fantasía para piano, coros y orquesta, op. 80",Beethoven
+^(la )?nueva patria,Nueva patria,Grieg
+^(a la de monforte|a la la de monforte|alala de monforte),Alalá de Monforte,Benedito
+^alalaa?s? y pandeirada,Alalá y pandeirada,
+^cantar (de )?pan?deiro|^cantar panadeiro,Cantar de pandeiro,Benedito
+^cantos? de bodas?,Cantos de boda,Benedito
+^tonadas? de ronda,Tonada de ronda,Benedito
+^cancion de marine ?ros,Canción de marineros,B. Fernández
+^(cancion|canto) de siega,Canción de siega,
+^(la parroquia|la pirroquia),La parroquia,Benedito
+^(riberana|riverana),Riberana,
+^scherzo bu[rs]lesco,Scherzo burlesco,Martini
+^senor zapater,Señor zapateritero,Benedito
+^ifigenia (en|in) aul,Ifigenia en Áulide (obertura),Gluck
+^(bolero de )?los diamantes de la corona,Los diamantes de la corona,Barbieri
+^(jota de )?gigantes y cabezudos,Jota de Gigantes y cabezudos,Caballero
+^canto de los vaqueros,Canto de los vaqueros de Suiza,Benedito
+^1812,1812 (obertura solemne),Tchaikovsky
+^andante can ?tabile del cuarteto,Andante cantabile del cuarteto en re,Tchaikovsky
+^(el |los )?(principe igor|danzas guerreras),El príncipe Igor (fragmentos),Borodin
+^(el )?buque fantasma$,El buque fantasma,Wagner
+^(a )?capella$|^canciones populares( espanolas)?$|^cuatro canciones populares|^cantos populares$|^lieder$|^sonata$|^melodia$|^romanza$|^cabal$|^racconto$|^musica y coros$|^de nuestro tesoro|^jota$|^$,(ignorar),
